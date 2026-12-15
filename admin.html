@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Mini CMS — Neo-Arcade Console</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@700&family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="admin-page" class="admin-dark-body">
+  <div class="zone-container admin-console-wrap">
+    <!-- Top Arcade HUD Header -->
+    <header id="admin-header" class="hud-panel admin-header-panel">
+      <div class="admin-header-inner">
+        <div class="admin-brand">
+          <div class="hud-top-meta">
+            <span class="hud-tag-live">CMS.CONSOLE</span>
+            <span class="hud-tag-code">AUTH GUARD // SUPABASE</span>
+          </div>
+          <div class="admin-title-row">
+            <h1 id="admin-page-title" class="hud-panel-title">ADMIN DASHBOARD</h1>
+            <span class="script-accent-inline" aria-hidden="true">Azka Azkiyai</span>
+          </div>
+        </div>
+
+        <nav id="admin-nav" class="admin-nav">
+          <a id="back-to-home-link" class="pill-cta-btn pill-cta-outline" href="index.html">&larr; Kembali ke Portofolio</a>
+          <button id="logout-btn" class="arcade-danger-btn hidden" type="button">LOGOUT</button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="admin-main" class="admin-main">
+      <!-- Section Login (Tampil jika belum login) -->
+      <section id="login-section" class="hud-panel login-panel">
+        <div class="hud-panel-bar">
+          <span class="hud-panel-tag">AUTH.GUARD // RESTRICTED</span>
+          <span class="hud-level-num">LVL.ADMIN</span>
+        </div>
+
+        <h2 id="login-heading" class="hud-section-title">LOGIN ADMIN</h2>
+
+        <p id="login-hint" class="helper-text">
+          Masuk dengan akun admin Supabase atau akun simulasi: <code>admin@azkiyai.com</code> / <code>admin123</code>.
+        </p>
+
+        <form id="login-form" class="form-stack">
+          <div class="form-group">
+            <label for="login-email">EMAIL</label>
+            <input id="login-email" name="email" type="email" placeholder="admin@azkiyai.com" required>
+          </div>
+          <div class="form-group">
+            <label for="login-password">PASSWORD</label>
+            <input id="login-password" name="password" type="password" placeholder="Masukkan password" required>
+          </div>
+          <p id="login-message" class="status-message hidden" role="alert"></p>
+          <button id="login-submit-btn" class="pill-cta-btn admin-submit-pill" type="submit">MASUK KE DASHBOARD</button>
+        </form>
+      </section>
+
+      <!-- Dashboard Mini CMS (Tampil jika sudah login) -->
+      <section id="cms-dashboard" class="cms-dashboard hidden">
+        <!-- Form Tambah Konten -->
+        <div id="add-content-card" class="hud-panel">
+          <div class="hud-panel-bar">
+            <span class="hud-panel-tag">CREATE // ENTRY BARU</span>
+            <span class="hud-dot-cyan" aria-hidden="true"></span>
+          </div>
+
+          <h2 id="add-content-heading" class="hud-section-title">TAMBAH KONTEN</h2>
+
+          <form id="add-content-form" class="form-stack">
+            <div class="form-group">
+              <label for="content-title">JUDUL KARYA</label>
+              <input id="content-title" name="title" type="text" placeholder="Contoh: Website Profil Kelas 10 RPL 2" required>
+            </div>
+
+            <div class="form-group">
+              <label for="content-category">KATEGORI</label>
+              <select id="content-category" name="category" required>
+                <option value="Web Development">Web Development</option>
+                <option value="Galeri Kreativitas">Galeri Kreativitas</option>
+                <option value="Coding & AI">Coding &amp; AI</option>
+                <option value="Hobi & Inspirasi">Hobi &amp; Inspirasi</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="content-image-url">URL GAMBAR (OPSIONAL)</label>
+              <input id="content-image-url" name="image_url" type="url" placeholder="https://example.com/gambar.jpg">
+            </div>
+
+            <div class="form-group">
+              <label for="content-summary">RINGKASAN SINGKAT</label>
+              <textarea id="content-summary" name="summary" rows="2" placeholder="Ringkasan singkat karya atau artikel..." required></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="content-body">ISI LENGKAP</label>
+              <textarea id="content-body" name="content" rows="5" placeholder="Tulis deskripsi atau isi lengkap di sini..." required></textarea>
+            </div>
+
+            <p id="cms-form-message" class="status-message hidden" role="status"></p>
+            <button id="add-content-btn" class="pill-cta-btn admin-submit-pill" type="submit">SIMPAN KONTEN</button>
+          </form>
+        </div>
+
+        <!-- Daftar Kelola & Hapus Konten -->
+        <div id="manage-content-card" class="hud-panel">
+          <div class="hud-panel-bar">
+            <span class="hud-panel-tag">ROSTER // KELOLA KONTEN</span>
+            <span class="hud-dot-magenta" aria-hidden="true"></span>
+          </div>
+
+          <h2 id="manage-content-heading" class="hud-section-title">DAFTAR KELOLA KONTEN</h2>
+
+          <div id="admin-content-list" class="admin-content-list">
+            <!-- Daftar konten admin dimuat secara dinamis oleh app.js -->
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Supabase Client CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body>
+</html>

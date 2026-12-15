@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Azka Azkiyai — Neo-Arcade Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@700&family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="public-page">
+  <!-- ========================================================================
+       ZONA 1: Interactive RPG Hero HUD (100vh)
+       ======================================================================== -->
+  <header id="hero-section" class="hero-hud">
+    <div class="hero-hud-grid-bg" aria-hidden="true"></div>
+
+    <!-- Top HUD Navigation Bar -->
+    <div class="hud-top-bar">
+      <a href="#focus-section" class="hud-back-btn">&lt; EXPLORE</a>
+      <div class="hud-top-meta">
+        <span class="hud-tag-live">SYS.ONLINE</span>
+        <span class="hud-tag-code">10-RPL-2 // 2026</span>
+      </div>
+    </div>
+
+    <!-- Main 3-Part Hero HUD Arena -->
+    <div class="hero-hud-arena">
+      <!-- Left Vertical Roster Strip (skewX -6deg) -->
+      <aside class="hud-roster-col" aria-label="Roster Tema Portofolio">
+        <div class="hud-roster-label">SELECT FOCUS</div>
+        <div id="hud-roster-list" class="hud-roster-list">
+          <button
+            type="button"
+            class="roster-item is-active"
+            data-roster-title="WEB DEVELOPMENT"
+            data-roster-stat="LVL.10 // HTML5 &amp; CSS3"
+            data-roster-desc="Mempelajari HTML untuk merekayasa struktur web dan CSS untuk merekayasa tampilan web yang interaktif."
+          >
+            <span class="roster-thumb roster-thumb-web">01</span>
+            <span class="roster-meta">
+              <strong>WEB DEV</strong>
+              <small>HTML &amp; CSS</small>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="roster-item"
+            data-roster-title="GALERI KREATIVITAS"
+            data-roster-stat="LVL.10 // SKETSA &amp; SENI"
+            data-roster-desc="Menggambar, membuat sketsa, dan mengkreasikan ilustrasi sebagai media ekspresi visual."
+          >
+            <span class="roster-thumb roster-thumb-art">02</span>
+            <span class="roster-meta">
+              <strong>KREATIVITAS</strong>
+              <small>GAMBAR &amp; SKETSA</small>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="roster-item"
+            data-roster-title="CODING &amp; AI"
+            data-roster-stat="LVL.10 // LOGIKA &amp; AI"
+            data-roster-desc="Memahami lebih dalam tentang pemrograman dan kecerdasan buatan agar bermanfaat bagi orang lain."
+          >
+            <span class="roster-thumb roster-thumb-ai">03</span>
+            <span class="roster-meta">
+              <strong>CODING &amp; AI</strong>
+              <small>TARGET BELAJAR</small>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="roster-item"
+            data-roster-title="HOBI &amp; INSPIRASI"
+            data-roster-stat="LVL.10 // BOLA &amp; MUSIK"
+            data-roster-desc="Bermain sepak bola untuk melatih kerja sama tim dan mendengarkan musik untuk menjaga semangat."
+          >
+            <span class="roster-thumb roster-thumb-hobby">04</span>
+            <span class="roster-meta">
+              <strong>HOBI</strong>
+              <small>BOLA &amp; MUSIK</small>
+            </span>
+          </button>
+        </div>
+      </aside>
+
+      <!-- Centerpiece: Avatar Silhouette + Cyan Energy Tethers -->
+      <div class="hero-centerpiece" aria-hidden="true">
+        <div class="cyan-ring cyan-ring-outer"></div>
+        <div class="cyan-ring cyan-ring-inner"></div>
+        <svg class="hero-avatar-svg" viewBox="0 0 280 340">
+          <!-- Cyan glowing energy tethers -->
+          <path d="M22 250 C60 190, 95 160, 140 150 C185 160, 220 190, 258 250" fill="none" stroke="#3DF5FF" stroke-width="2.5" stroke-dasharray="6 4" />
+          <path d="M40 120 C90 100, 120 140, 140 140 C160 140, 190 100, 240 120" fill="none" stroke="#3DF5FF" stroke-width="1.8" opacity="0.8" />
+          <!-- Stylized dark anime/arcade silhouette -->
+          <circle cx="140" cy="96" r="42" fill="#0B0D10" stroke="#3DF5FF" stroke-width="2.5" />
+          <path d="M98 90 C100 54, 180 54, 182 90 C172 72, 152 68, 140 72 C128 68, 108 72, 98 90 Z" fill="#1E222B" />
+          <path d="M68 320 L84 196 C90 164, 114 150, 140 150 C166 150, 190 164, 196 196 L212 320 Z" fill="#0B0D10" stroke="#3DF5FF" stroke-width="2.5" />
+          <!-- Monogram Core -->
+          <text x="140" y="238" text-anchor="middle" fill="#FFFFFF" font-family="Anton, sans-serif" font-size="38" letter-spacing="4">MA</text>
+          <text x="140" y="262" text-anchor="middle" fill="#3DF5FF" font-family="Chakra Petch, monospace" font-size="12" font-weight="700">10 RPL 2</text>
+        </svg>
+      </div>
+
+      <!-- Right Character Stats & Metrics Panel (skewX -6deg) -->
+      <section class="hud-stats-panel" aria-label="Profil dan Statistik Kreator">
+        <div class="hud-stats-inner">
+          <div class="hud-level-row">
+            <span id="owner-role" class="hud-role-badge">SISWA RPL • 10 RPL 2</span>
+            <span class="hud-level-num">LEVEL.10</span>
+          </div>
+
+          <h1 id="owner-name" class="hud-creator-name">MUHAMMAD AZKA AZKIYAI</h1>
+
+          <p id="owner-bio" class="hud-bio">
+            Halo, nama saya Muhammad Azka Azkiyai dari kelas 10 RPL 2. Saya sedang mempelajari coding untuk membuat sistem web atau aplikasi.
+          </p>
+
+          <div id="hud-active-focus-readout" class="hud-active-readout">
+            <span id="hud-roster-stat" class="hud-readout-tag">LVL.10 // HTML5 &amp; CSS3</span>
+            <p id="hud-roster-desc" class="hud-readout-desc">
+              Mempelajari HTML untuk merekayasa struktur web dan CSS untuk merekayasa tampilan web yang interaktif.
+            </p>
+          </div>
+
+          <!-- Horizontal Stat Bars -->
+          <div class="hud-stat-bars">
+            <div class="stat-bar-item">
+              <div class="stat-bar-head">
+                <span>HTML &amp; CSS</span>
+                <span class="stat-num">90000</span>
+              </div>
+              <div class="stat-track">
+                <div class="stat-fill" style="width: 90%;"></div>
+              </div>
+            </div>
+
+            <div class="stat-bar-item">
+              <div class="stat-bar-head">
+                <span>CREATIVITY</span>
+                <span class="stat-num">85000</span>
+              </div>
+              <div class="stat-track">
+                <div class="stat-fill" style="width: 85%;"></div>
+              </div>
+            </div>
+
+            <div class="stat-bar-item">
+              <div class="stat-bar-head">
+                <span>CODING &amp; AI</span>
+                <span class="stat-num">80000</span>
+              </div>
+              <div class="stat-track">
+                <div class="stat-fill" style="width: 80%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skill Breakdown Widget (Dot-Matrix + Bubble Chart) -->
+          <div class="skill-breakdown-widget">
+            <div class="dot-matrix-box">
+              <div class="widget-label">
+                <span>WEB FOCUS</span>
+                <strong class="stat-num">85%</strong>
+              </div>
+              <div class="dot-matrix-grid" aria-hidden="true">
+                <!-- 5x10 compact high-density dot matrix (50 dots, 85% active) -->
+                <span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span>
+                <span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span>
+                <span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span>
+                <span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span>
+                <span class="dot is-on"></span><span class="dot is-on"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              </div>
+            </div>
+
+            <div class="bubble-chart-box" aria-label="Distribusi Minat">
+              <div class="bubble bubble-magenta"><span>50%</span><small>WEB</small></div>
+              <div class="bubble bubble-lime"><span>35%</span><small>ART</small></div>
+              <div class="bubble bubble-cyan"><span>15%</span><small>AI</small></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ======================================================================
+         ZONA 2: Split Editorial & Dynamic Showcase (2-Column Asymmetric Grid)
+         ====================================================================== -->
+    <section id="focus-section" class="zone-section split-editorial-section">
+      <div class="zone-container split-editorial-grid">
+        <!-- Kolom Kiri: Vertical Chapter Strips + 2 Floating White Device Mockups -->
+        <div class="editorial-left-col">
+          <div class="editorial-header-row">
+            <h2 id="focus-heading" class="script-section-title">Content</h2>
+            <span class="micro-chapter-note">3 FOKUS UTAMA &amp; MINAT</span>
+          </div>
+
+          <div class="chapter-stage">
+            <!-- Vertical Chapter Strips in Background -->
+            <div class="chapter-strips" aria-hidden="true">
+              <div class="chapter-strip strip-1"><span>CHAPTER 1</span></div>
+              <div class="chapter-strip strip-2"><span>CHAPTER 2</span></div>
+              <div class="chapter-strip strip-3"><span>CHAPTER 3</span></div>
+              <div class="chapter-strip strip-4"><span>CHAPTER 4</span></div>
+            </div>
+
+            <!-- Floating White Device Mockups (Focus 1 & Focus 2) -->
+            <div id="focus-grid" class="floating-mockups-layer">
+              <article id="focus-card-1" class="device-mockup-card">
+                <div class="mockup-notch" aria-hidden="true"></div>
+                <span class="mockup-badge badge-crimson">FOKUS 01</span>
+                <h3 class="mockup-title">Web Development</h3>
+                <p class="mockup-text">
+                  Mempelajari HTML untuk merekayasa web dan CSS untuk merekayasa tampilan web agar rapi dan interaktif.
+                </p>
+                <div class="mockup-footer-tag">HTML5 &bull; CSS3</div>
+              </article>
+
+              <article id="focus-card-2" class="device-mockup-card mockup-offset">
+                <div class="mockup-notch" aria-hidden="true"></div>
+                <span class="mockup-badge badge-cyan">FOKUS 02</span>
+                <h3 class="mockup-title">Hobi &amp; Kreativitas</h3>
+                <p class="mockup-text">
+                  Bermain sepak bola, mendengarkan musik, serta mengkreasikan kreativitas melalui menggambar.
+                </p>
+                <div class="mockup-footer-tag">SKETSA &bull; MUSIK</div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kolom Kanan: High-Contrast VS / Case Study Split Card (Focus 3) -->
+        <div class="editorial-right-col">
+          <article id="focus-card-3" class="vs-split-card">
+            <div class="vs-panel vs-panel-crimson">
+              <span class="vs-kicker">FOKUS 03 // VISI</span>
+              <h3 class="vs-heading">TARGET BELAJAR</h3>
+              <p class="vs-text">
+                Memahami secara lebih dalam tentang coding dan AI serta menciptakan karya yang bermanfaat untuk orang lain.
+              </p>
+            </div>
+
+            <div class="vs-divider-badge" aria-hidden="true">VS</div>
+
+            <div class="vs-panel vs-panel-dark">
+              <span class="vs-kicker">TEMA PORTOFOLIO</span>
+              <h3 class="vs-heading">INTERACTIVE HUB</h3>
+              <p class="vs-text">
+                Menggabungkan semua minat yang disukai menjadi web interaktif yang memadukan proyek web, galeri sketsa, catatan AI, dan hobi.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         ZONA 3: 3D Concave Panoramic Carousel (Galeri & Daftar Karya Dinamis)
+         ====================================================================== -->
+    <section id="portfolio-section" class="zone-section panoramic-section">
+      <div class="zone-container">
+        <div class="panoramic-header">
+          <div class="studio-badge-row">
+            <span class="studio-dot" aria-hidden="true"></span>
+            <span class="studio-name">AZKIYAI STUDIO</span>
+          </div>
+          <h2 id="portfolio-heading" class="panoramic-title">GALERI &amp; DAFTAR KARYA</h2>
+          <p id="portfolio-subtitle" class="panoramic-subtitle">
+            Web Development &bull; Galeri Kreativitas &bull; Coding &amp; AI &bull; Hobi &amp; Inspirasi
+          </p>
+        </div>
+
+        <div class="panoramic-stage">
+          <div id="portfolio-grid" class="portfolio-grid panoramic-track">
+            <!-- Daftar karya dimuat secara dinamis oleh app.js -->
+          </div>
+        </div>
+
+        <p class="panoramic-caption">
+          Combining web engineering, digital sketches, AI experiments, and daily inspiration...
+        </p>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         ZONA 4: Radial Arc Gallery & CTA Footer ("Gather here")
+         ====================================================================== -->
+    <section id="motto-section" class="zone-section radial-arc-section">
+      <div class="zone-container arc-container">
+        <!-- Semicircular Arc of 9 Squircle Media Tiles -->
+        <div class="radial-arc-gallery" aria-hidden="true">
+          <div class="arc-tile arc-1"><span>HTML</span></div>
+          <div class="arc-tile arc-2"><span>CSS</span></div>
+          <div class="arc-tile arc-3"><span>JS</span></div>
+          <div class="arc-tile arc-4"><span>ART</span></div>
+          <div class="arc-tile arc-5"><span>RPL</span></div>
+          <div class="arc-tile arc-6"><span>AI</span></div>
+          <div class="arc-tile arc-7"><span>GOAL</span></div>
+          <div class="arc-tile arc-8"><span>MUSIC</span></div>
+          <div class="arc-tile arc-9"><span>CODE</span></div>
+        </div>
+
+        <!-- Focal Point in Center of Arc -->
+        <div class="arc-focal-content">
+          <h2 class="spatial-heading">Gather here</h2>
+          <blockquote id="motto-quote" class="arc-motto-text">
+            &ldquo;Dunia punya ribuan alasan untuk membuatmu hancur, tapi kamu hanya butuh satu alasan untuk bangkit kembali.&rdquo;
+          </blockquote>
+
+          <div id="social-links" class="arc-cta-group">
+            <a
+              id="github-link"
+              class="pill-cta-btn"
+              href="https://github.com/Azkiyai"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub (@Azkiyai)
+            </a>
+            <a
+              id="instagram-link"
+              class="pill-cta-btn pill-cta-outline"
+              href="https://instagram.com/azkiyaii"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Instagram (@azkiyaii)
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="main-footer" class="main-footer">
+    <div class="zone-container footer-inner">
+      <p id="copyright-text" class="copyright-text">
+        &copy; 2026 Muhammad Azka Azkiyai &bull; Kelas 10 RPL 2
+      </p>
+      <a id="admin-login-link" class="admin-login-link" href="admin.html">Admin Login</a>
+    </div>
+  </footer>
+
+  <!-- Modal Detail Karya -->
+  <div id="detail-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div id="modal-backdrop" class="modal-backdrop"></div>
+    <div id="modal-dialog" class="modal-dialog">
+      <button id="close-modal-btn" class="modal-close-btn" type="button" aria-label="Tutup modal">&times;</button>
+      <img id="modal-image" class="modal-image" src="https://placehold.co/600x400" alt="Gambar Karya">
+      <div class="modal-body">
+        <span id="modal-category" class="badge">Kategori</span>
+        <h3 id="modal-title" class="modal-title">Judul Karya</h3>
+        <p id="modal-content" class="modal-content"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Supabase Client CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body>
+</html>
